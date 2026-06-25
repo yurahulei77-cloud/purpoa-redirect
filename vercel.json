@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://purpoa.app/$1",
+      "destination": "https://purposa.app/$1",
       "permanent": false
     }
   ]
